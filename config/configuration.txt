@@ -1,0 +1,8 @@
+# Base configuration for UI tests
+browser=CHROME
+headless=false
+baseUrl=https://hrm.neotechacademy.com/
+implicitWaitSeconds=10
+pageLoadTimeoutSeconds=30
+adminUsername=admin
+adminPassword=Neotech@123

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-23T07:51:49 PST" name="Surefire suite" finished-at="2025-11-23T07:52:05 PST" duration-ms="15879">
+    <groups>
+    </groups>
+    <test started-at="2025-11-23T07:51:49 PST" name="Surefire test" finished-at="2025-11-23T07:52:05 PST" duration-ms="15879">
+      <class name="com.neotech.aist.ui.login.LoginTests">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.neotech.aist.ui.login.LoginTests@5d1659ea]" started-at="2025-11-23T07:51:53 PST" name="setUp" finished-at="2025-11-23T07:51:55 PST" duration-ms="2849" status="PASS">
+          <params>
+            <param index="0">
+              <value is-null="true"/>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="shouldLoginSuccessfully()[pri:0, instance:com.neotech.aist.ui.login.LoginTests@5d1659ea]" started-at="2025-11-23T07:51:55 PST" name="shouldLoginSuccessfully" description="Logs in with default admin credentials and verifies dashboard loads" finished-at="2025-11-23T07:51:58 PST" duration-ms="3051" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldLoginSuccessfully -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.neotech.aist.ui.login.LoginTests@5d1659ea]" started-at="2025-11-23T07:51:58 PST" name="tearDown" finished-at="2025-11-23T07:51:59 PST" duration-ms="81" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.neotech.aist.ui.login.LoginTests@5d1659ea]" started-at="2025-11-23T07:51:59 PST" name="setUp" finished-at="2025-11-23T07:52:01 PST" duration-ms="2782" status="PASS">
+          <params>
+            <param index="0">
+              <value is-null="true"/>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="shouldShowErrorForInvalidCredentials()[pri:0, instance:com.neotech.aist.ui.login.LoginTests@5d1659ea]" started-at="2025-11-23T07:52:01 PST" name="shouldShowErrorForInvalidCredentials" description="Attempts login with invalid password and expects Retry Login page" finished-at="2025-11-23T07:52:04 PST" duration-ms="3179" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldShowErrorForInvalidCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.neotech.aist.ui.login.LoginTests@5d1659ea]" started-at="2025-11-23T07:52:04 PST" name="tearDown" finished-at="2025-11-23T07:52:05 PST" duration-ms="85" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.neotech.aist.ui.login.LoginTests -->
+      <class name="com.neotech.aist.smoke.BootstrapTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.neotech.aist.smoke.BootstrapTest@6c25e6c4]" started-at="2025-11-23T07:51:49 PST" name="setUp" finished-at="2025-11-23T07:51:52 PST" duration-ms="3702" status="PASS">
+          <params>
+            <param index="0">
+              <value is-null="true"/>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="shouldLoadLoginPage()[pri:0, instance:com.neotech.aist.smoke.BootstrapTest@6c25e6c4]" started-at="2025-11-23T07:51:52 PST" name="shouldLoadLoginPage" description="Verifies that the framework can load the HRM login page" finished-at="2025-11-23T07:51:52 PST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldLoadLoginPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.neotech.aist.smoke.BootstrapTest@6c25e6c4]" started-at="2025-11-23T07:51:52 PST" name="tearDown" finished-at="2025-11-23T07:51:53 PST" duration-ms="88" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.neotech.aist.smoke.BootstrapTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

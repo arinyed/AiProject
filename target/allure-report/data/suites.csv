@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","6","Verifies that the framework can load the HRM login page","Surefire suite","2025-11-23","passed","2025-11-23","com.neotech.aist.smoke.BootstrapTest","Surefire test","com.neotech.aist.smoke.BootstrapTest","shouldLoadLoginPage"
+"","3177","Attempts login with invalid password and expects Retry Login page","Surefire suite","2025-11-23","passed","2025-11-23","com.neotech.aist.ui.login.LoginTests","Surefire test","com.neotech.aist.ui.login.LoginTests","shouldShowErrorForInvalidCredentials"
+"","3048","Logs in with default admin credentials and verifies dashboard loads","Surefire suite","2025-11-23","passed","2025-11-23","com.neotech.aist.ui.login.LoginTests","Surefire test","com.neotech.aist.ui.login.LoginTests","shouldLoginSuccessfully"
